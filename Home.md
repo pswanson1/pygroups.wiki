@@ -1,6 +1,6 @@
-##**This function adds energy groups to your mdp file**##
+**This function adds energy groups to your mdp file**
 
-Adopted from [Alex K. Chew](https://www.alexkchew.com/tutorials/using-energy-groups-in-gromacs)
+I essentially just copied from [Alex K. Chew](https://www.alexkchew.com/tutorials/using-energy-groups-in-gromacs) but I dont know C so I uhh, just put it into python please dont hate me. He has a better and more thorough way of explaining this and has an actual job so maybe look at his tutorial okay?
 
 * first: run your simulation
 * make an index file that contains your energy groups of interest and nothing else
