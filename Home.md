@@ -1,4 +1,7 @@
 ##**This function adds energy groups to your mdp file**##
+
+Adopted from [Alex K. Chew](https://www.alexkchew.com/tutorials/using-energy-groups-in-gromacs)
+
 * first: run your simulation
 * make an index file that contains your energy groups of interest and nothing else
 * upload your desired md.mdp file here and enter the energy_groups that you made in the index file
@@ -10,3 +13,6 @@
 * LJ = lenny jones
 * SR = short range
 * Coul = you used PME so you cant decompose
+
+
+Adopted from [Alex K. Chew](https://www.alexkchew.com/tutorials/using-energy-groups-in-gromacs)
